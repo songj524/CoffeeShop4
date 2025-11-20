@@ -1,0 +1,9 @@
+rootProject.name = 'CoffeeShop-main'
+
+include 'gateway-service'
+include 'eureka-server'
+include 'customer-service'
+include 'order-service'
+include 'auth-service'
+include 'menu-service'
+include 'review-service'

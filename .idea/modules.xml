@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/auth-service/CoffeeShop-main.auth-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/auth-service/CoffeeShop-main.auth-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/customer-service/CoffeeShop-main.customer-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/customer-service/CoffeeShop-main.customer-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/eureka-server/CoffeeShop-main.eureka-server.main.iml" filepath="$PROJECT_DIR$/.idea/modules/eureka-server/CoffeeShop-main.eureka-server.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/gateway-service/CoffeeShop-main.gateway-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/gateway-service/CoffeeShop-main.gateway-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/menu-service/CoffeeShop-main.menu-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/menu-service/CoffeeShop-main.menu-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/order-service/CoffeeShop-main.order-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/order-service/CoffeeShop-main.order-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/review-service/CoffeeShop-main.review-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/review-service/CoffeeShop-main.review-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/auth-service/sb3_msa3.auth-service.iml" filepath="$PROJECT_DIR$/.idea/modules/auth-service/sb3_msa3.auth-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/auth-service/sb3_msa3.auth-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/auth-service/sb3_msa3.auth-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/auth-service/sb3_msa3.auth-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/auth-service/sb3_msa3.auth-service.test.iml" />
+    </modules>
+  </component>
+</project>
